@@ -1,14 +1,22 @@
-# Bazzite-NEWvidia
+# Bazzite-21-Seconds-Later
 
 **Independent research fork · Bazzite integration and testing**
 
 This fork investigates intermittent desktop stutter on KDE Plasma Wayland with an RTX 3060. The pointer, windows and video briefly hitch while audio continues. The same symptoms occurred on Arch Linux, so the investigation spans both the operating system and the graphics driver.
 
+### Why “21 Seconds Later”?
+
+In one test, three slow KWin D-Bus replies arrived 21 seconds apart. The requests took 308, 359 and 334 milliseconds respectively. **The 21 seconds refer to the gap between slow replies.** We measured response times, so the exact duration of each visible hitch remains unknown.
+
+The same spacing appeared in several runs, but other gaps ranged from 17 to 36 seconds. The name captures a clue we want to explain. We haven’t confirmed a fixed timer or identified the cause.
+
+### What this fork tests
+
 The goal here is to reproduce the problem on a stock Bazzite image and compare it with experimental builds that change one component at a time. The [companion NVIDIA fork](https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some) covers driver internals.
 
 **Status:** Investigation in progress. No custom image or verified fix is available. For everyday use, follow [Bazzite’s official installation guide](https://bazzite.gg/).
 
-[Research branch](https://github.com/the-patch-dev/bazzite-NEWvidia/tree/research/nvidia-stutter) · [Bazzite issue #6629](https://github.com/ublue-os/bazzite/issues/6629) · [Upstream repository](https://github.com/ublue-os/bazzite)
+[Research branch](https://github.com/the-patch-dev/Bazzite-21-Seconds-Later/tree/research/nvidia-stutter) · [Bazzite issue #6629](https://github.com/ublue-os/bazzite/issues/6629) · [Upstream repository](https://github.com/ublue-os/bazzite)
 
 ---
 
