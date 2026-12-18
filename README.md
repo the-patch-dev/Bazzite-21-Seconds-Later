@@ -1,3 +1,19 @@
+# Bazzite-NEWvidia
+
+**Independent research fork · Bazzite integration and testing**
+
+This fork investigates intermittent desktop stutter on KDE Plasma Wayland with an RTX 3060. The pointer, windows and video briefly hitch while audio continues. The same symptoms occurred on Arch Linux, so the investigation spans both the operating system and the graphics driver.
+
+The goal here is to reproduce the problem on a stock Bazzite image and compare it with experimental builds that change one component at a time. The [companion NVIDIA fork](https://github.com/the-patch-dev/open-gpu-kernel-modules) covers driver internals.
+
+**Status:** Investigation in progress. No custom image or verified fix is available. For everyday use, follow [Bazzite’s official installation guide](https://bazzite.gg/).
+
+[Research branch](https://github.com/the-patch-dev/bazzite-NEWvidia/tree/research/nvidia-stutter) · [Bazzite issue #6629](https://github.com/ublue-os/bazzite/issues/6629) · [Upstream repository](https://github.com/ublue-os/bazzite)
+
+---
+
+## Upstream Bazzite documentation
+
 <p align="center" >
   <a href="https://bazzite.gg/" >
     <picture>
